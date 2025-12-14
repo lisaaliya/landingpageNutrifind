@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutrisFind - Solusi Resep Simpel, Bergizi, & Anti-Boros</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fff7; /* Even lighter, fresh background */
+        }
+        /* Custom styles for the fresh, sage green look */
+        .primary-color {
+            background-color: #3c6e40; /* Deep Sage Green */
+        }
+        .primary-text {
+            color: #3c6e40;
+        }
+        .secondary-color {
+            background-color: #94b998; /* Light Sage Accent */
+        }
+        /* Animation for CTA */
+        @keyframes pulse-yellow {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); box-shadow: 0 0 15px rgba(255, 204, 0, 0.8); }
+        }
+        .cta-pulse {
+            animation: pulse-yellow 2s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-white shadow-lg sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold primary-text">NutrisFind</h1>
+            <nav>
+                <a href="#cta" class="px-5 py-2 primary-color text-white font-medium rounded-full hover:bg-[#325c35] transition duration-300 shadow-lg">Dapatkan Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="primary-color text-white pt-16 pb-20 md:pt-24 md:pb-32 relative overflow-hidden" id="hero">
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <p class="text-yellow-300 font-semibold mb-3 tracking-wider">SOLUSI ANAK KOST & KELUARGA MUDA</p>
+            <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-5 leading-tight">
+                Ubah Bahan Sisa Kulkas Jadi <span class="text-yellow-400">Resep Lezat & Bergizi</span> dalam Sekejap!
+            </h2>
+            <p class="text-lg md:text-xl mb-10 font-light max-w-3xl mx-auto">
+                **Stop Food Waste, Start Smart Cooking!** NutrisFind adalah panduan resep yang cerdas, praktis, anti-boros, dan lengkap dengan informasi gizi.
+            </p>
+            
+            <div class="mb-10 p-5 bg-white text-gray-900 rounded-2xl shadow-2xl inline-block transform hover:scale-105 transition duration-500 border-4 border-yellow-500">
+                <p class="text-xl font-semibold text-red-600 mb-1">PROMO SPESIAL PERDANA!</p>
+                <p class="text-2xl font-normal line-through text-gray-500">Normal Rp 50.000</p>
+                <p class="text-6xl font-extrabold primary-text">HANYA Rp 12.000</p>
+            </div>
+            
+            <div id="cta">
+                <a href="https://nutrifindrecipes.lovable.app"
+                    target="_blank"
+                    class="inline-flex items-center justify-center bg-yellow-400 text-gray-900 text-2xl font-extrabold py-4 px-12 rounded-full shadow-2xl hover:bg-yellow-300 transition duration-300 cta-pulse border-b-4 border-yellow-600">
+                    <i class="fa-solid fa-cart-shopping w-7 h-7 mr-3"></i>
+                    YA, SAYA MAU RESEP ANTI-BOROS INI!
+                </a>
+            </div>
+            <p class="mt-4 text-sm opacity-90 italic">Klik sekarang sebelum harga kembali normal!</p>
+        </div>
+    </section>
+
+    <section class="py-16 bg-f7fff7" id="problem">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 primary-text">Apakah Ini Masalah Anda Setiap Hari?</h3>
+            <div class="grid md:grid-cols-2 gap-10 text-center">
+                <div class="p-6 bg-red-50 rounded-xl shadow-lg border-l-4 border-red-400">
+                    <i class="fa-solid fa-sack-xmark text-4xl text-red-500 mb-3"></i>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-800">Makanan Sering Terbuang</h4>
+                    <p class="text-gray-600">Sering membeli bahan yang akhirnya busuk di kulkas karena bingung mau dimasak apa?</p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-xl shadow-lg border-l-4 border-blue-400">
+                    <i class="fa-solid fa-face-thinking text-4xl text-blue-500 mb-3"></i>
+                    <h4 class="text-xl font-semibold mb-2 text-gray-800">Bingung & Membuang Waktu</h4>
+                    <p class="text-gray-600">Menghabiskan waktu berjam-jam untuk mencari ide resep yang cocok dengan stok bahan dan diet Anda?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white" id="manfaat">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 primary-text">Inilah Keunggulan NutrisFind: Resep yang Lebih dari Sekedar Masakan</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="p-6 rounded-xl shadow-xl transition duration-300 border-t-8 border-yellow-400 bg-green-50">
+                    <i class="fa-solid fa-recycle text-4xl primary-text mb-4"></i>
+                    <h4 class="text-2xl font-extrabold mb-2 text-gray-800">Maksimalisasi Bahan Kulkas</h4>
+                    <p class="text-gray-600">Cukup masukkan bahan sisa Anda. NutrisFind akan menyulapnya menjadi hidangan yang lezat, sehat, dan menghemat uang belanja.</p>
+                </div>
+
+                <div class="p-6 rounded-xl shadow-xl transition duration-300 border-t-8 border-yellow-400 bg-green-50">
+                    <i class="fa-solid fa-heart-pulse text-4xl primary-text mb-4"></i>
+                    <h4 class="text-2xl font-extrabold mb-2 text-gray-800">Jaminan Gizi & Diet Terukur</h4>
+                    <p class="text-gray-600">Setiap resep hadir dengan data akurat (Energi, Protein, Lemak, Karbo) dan penanda diet (Keto, Rendah Karbo, dll.) untuk gaya hidup sehat Anda.</p>
+                </div>
+
+                <div class="p-6 rounded-xl shadow-xl transition duration-300 border-t-8 border-yellow-400 bg-green-50">
+                    <i class="fa-solid fa-stopwatch text-4xl primary-text mb-4"></i>
+                    <h4 class="text-2xl font-extrabold mb-2 text-gray-800">Resep Praktis, Siap Saji Cepat</h4>
+                    <p class="text-gray-600">Dirancang untuk yang sibuk. Resep-resep di NutrisFind mudah diikuti, cepat disiapkan, tanpa mengurangi kualitas rasa dan nutrisi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 secondary-color text-gray-900" id="scarcity">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-4">STOP TUNDA KESEHATAN & HEMAT ANDA!</h3>
+            <p class="text-xl mb-6 font-medium">
+                Pikirkan berapa banyak uang yang Anda buang karena bahan makanan terbuang? Hanya dengan <span class="text-red-700 font-extrabold">Rp 12.000</span>, Anda mendapatkan investasi jangka panjang untuk efisiensi dapur Anda.
+            </p>
+            <div class="bg-red-600 text-white p-4 rounded-lg inline-block shadow-xl">
+                <p class="text-2xl font-bold">Harga Promo ini <span class="underline">TIDAK BERLAKU SELAMANYA!</span></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-f0fff0" id="preview">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-8 primary-text">Intip Tampilan Panduan Resep NutrisFind</h3>
+            <p class="text-lg mb-8 max-w-2xl mx-auto text-gray-700">
+                Desain bersih, dominasi *sage green* yang menenangkan, dan tata letak yang fokus pada kemudahan membaca dan informasi gizi yang esensial.
+            </p>
+            
+            <img src="uploaded:image_954d38.png-989f59b5-950e-4a0b-be33-cabc596b5fd8"
+                  alt="Tampilan Panduan Resep NutrisFind"
+                  class="mx-auto w-full max-w-xl h-auto rounded-2xl shadow-2xl border-4 border-[#3c6e40] object-cover transition duration-500 hover:shadow-3xl">
+            <p class="mt-4 text-sm italic text-gray-600">Contoh halaman resep: fokus pada langkah mudah dan data gizi.</p>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white border-t border-gray-100" id="author">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold primary-text mb-4">Dirancang Khusus oleh Lisa Aliya Yumna</h3>
+            <div class="flex flex-col items-center">
+                <img src="https://placehold.co/120x120/3c6e40/ffffff?text=Lisa+Yumna" alt="Lisa Aliya Yumna" class="w-28 h-28 rounded-full mb-4 shadow-xl border-4 border-yellow-400">
+                <h4 class="text-2xl font-extrabold text-gray-800">Lisa Aliya Yumna</h4>
+                <p class="text-gray-600 mt-2 max-w-2xl italic">
+                    "Saya menciptakan NutrisFind karena saya tahu betapa frustrasinya memiliki bahan di kulkas tetapi tidak tahu harus memasak apa. Ini adalah solusi saya untuk hidup sehat, hemat, dan efisien."
+                </p>
+                <a href="https://nutrifindrecipes.lovable.app" target="_blank" class="mt-4 text-md font-bold primary-text hover:underline flex items-center">
+                    <i class="fa-solid fa-external-link-alt mr-2"></i> Kunjungi Proyek Utama NutrisFind
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 primary-color bg-opacity-95" id="final-cta-bottom">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="text-4xl font-extrabold mb-4 text-white">Jangan Tunda Lagi! Waktunya Masak Cerdas & Hemat</h3>
+            <p class="text-xl text-white opacity-90 mb-8 font-light">
+                Dapatkan akses instan ke panduan resep yang akan mengubah kebiasaan masak Anda selamanya.
+            </p>
+            <div class="mb-6 p-3 bg-red-500 text-white rounded-xl inline-block shadow-lg border-2 border-white">
+                <p class="text-3xl font-bold">KHUSUS HARI INI: RP 12.000!</p>
+            </div>
+            
+            <a href="https://nutrifindrecipes.lovable.app"
+                target="_blank"
+                class="inline-flex items-center justify-center bg-yellow-400 text-gray-900 text-xl font-bold py-4 px-10 rounded-full shadow-2xl hover:bg-yellow-300 transition duration-300 transform hover:scale-105">
+                <i class="fa-solid fa-arrow-circle-right w-6 h-6 mr-3"></i>
+                AMBIL PROMO RP 12.000 SEKARANG
+            </a>
+            <p class="mt-4 text-sm opacity-80">Anda akan diarahkan ke halaman produk untuk informasi pemesanan.</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm">
+            <p>&copy; 2025 NutrisFind by Lisa Aliya Yumna. Solusi Sehat & Simpel.</p>
+            <div class="mt-2">
+                <a href="#hero" class="hover:text-yellow-400 mx-2">Beranda</a> | 
+                <a href="#manfaat" class="hover:text-yellow-400 mx-2">Manfaat</a> | 
+                <a href="https://nutrifindrecipes.lovable.app" target="_blank" class="hover:text-yellow-400 mx-2">Link Produk</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
